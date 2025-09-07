@@ -1,0 +1,25 @@
+# Core
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+joblib>=1.4
+scipy>=1.12
+
+# Audio
+librosa>=0.10
+sounddevice>=0.4 # mic capture (fallback: pyaudio)
+transformers>=4.43
+torch>=2.2
+torchaudio>=2.2
+
+# Video / CV
+opencv-python>=4.9
+mediapipe>=0.10 # fallback for face/pose
+
+# CLI/UX
+typer[all]>=0.12
+rich>=13.7
+tqdm>=4.66
+
+# Misc
+protobuf<5 # mediapipe constraint (as of 2025-08)
